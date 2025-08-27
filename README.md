@@ -1,4 +1,4 @@
-### Spotify Web-Page Clone (CSS Only)
+# Spotify Web-Page Clone (CSS Only)
 
 This project is a clone of the Spotify landing page, built using HTML and pure CSS. It replicates the structure and style of Spotify’s official website layout to practice front-end design using only vanilla web technologies.
 
